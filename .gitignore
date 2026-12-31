@@ -1,0 +1,5 @@
+# Binario de Projectivy (usar siempre la release oficial de GitHub)
+*.apk
+
+# Respaldo local del dispositivo (no publicar por privacidad)
+respaldo_paquetes.txt
